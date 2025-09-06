@@ -3,7 +3,7 @@ export default function HomePage() {
     <>
       <div className="text-center text-3xl bg-amber-400">
 
-        Hello IAM Shriyansg
+        Hello IAM Shriyansh Gupta
 
       </div>
     </>
